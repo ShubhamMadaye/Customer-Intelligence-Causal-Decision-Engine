@@ -1,0 +1,27 @@
+# Core Data & Numerical Computing
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.12.0
+statsmodels>=0.14.0
+pyyaml>=6.0.1
+
+# Database & SQL
+sqlalchemy>=2.0.25
+psycopg2-binary>=2.9.9
+
+# Machine Learning & Causal Inference
+scikit-learn>=1.4.0
+lightgbm>=4.3.0
+xgboost>=2.0.3
+econml>=0.15.0
+shap>=0.45.0
+
+# Visualization & Dashboard
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.19.0
+streamlit>=1.32.0
+
+# Experiment Tracking & Testing
+mlflow>=2.11.0
+pytest>=8.0.0

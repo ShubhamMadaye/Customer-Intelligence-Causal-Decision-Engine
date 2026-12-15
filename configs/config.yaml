@@ -1,0 +1,49 @@
+project:
+  name: "Customer Intelligence & Causal Decision Engine"
+  version: "0.1.0"
+  random_seed: 42
+
+paths:
+  raw_data: "data/raw/hillstrom_email_marketing.csv"
+  processed_dir: "data/processed"
+  sqlite_db: "data/processed/customer_intelligence.db"
+  reports_dir: "reports"
+  logs_dir: "logs"
+
+database:
+  # Default to local SQLite for zero-config reproducibility; override with PostgreSQL URI in production
+  uri: "sqlite:///data/processed/customer_intelligence.db"
+  schema_file: "sql/schema.sql"
+  analysis_sql_file: "sql/customer_analysis.sql"
+
+data_validation:
+  expected_rows: 64000
+  expected_columns:
+    - recency
+    - history_segment
+    - history
+    - mens
+    - womens
+    - zip_code
+    - newbie
+    - channel
+    - segment
+    - visit
+    - conversion
+    - spend
+  allowed_segments:
+    - "No E-Mail"
+    - "Mens E-Mail"
+    - "Womens E-Mail"
+  allowed_channels:
+    - "Web"
+    - "Phone"
+    - "Multichannel"
+  allowed_zip_codes:
+    - "Urban"
+    - "Surburban"
+    - "Rural"
+
+campaign:
+  unit_cost_email: 0.05
+  gross_margin: 0.40
